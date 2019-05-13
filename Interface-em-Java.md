@@ -10,6 +10,7 @@ Uma interface se parece bastante com uma classe abstrata que tenha apenas métod
  `public abstract double getValor();`
 `}`
 
+Fonte: Desbravando java e Orientação a Bojetos - Rodrigo Turini
 
 Como todo método sem corpo de uma interface é abstrato, o uso do modificador abstract é opcional. Não precisamos também adicionar o modificador public, pois seus métodos também são públicos por padrão. Podemos simplificar a escrita da interface Produto deixando apenas:
 
