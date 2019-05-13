@@ -6,15 +6,14 @@ Esse tipo de contrato Java é conhecido como `Interface`.
 
 Uma interface se parece bastante com uma classe abstrata que tenha apenas métodos abstratos, mas no lugar de declará-la como uma classe, utilizamos a palavra reservada `interface`:
 
-`public interface Produto{`
- `public abstract double getValor();`
-`}`
-
-Fonte: Desbravando java e Orientação a Bojetos - Rodrigo Turini
+> `public interface Produto{`
+>  `public abstract double getValor();`
+> `}`
 
 Como todo método sem corpo de uma interface é abstrato, o uso do modificador abstract é opcional. Não precisamos também adicionar o modificador public, pois seus métodos também são públicos por padrão. Podemos simplificar a escrita da interface Produto deixando apenas:
 
-`public interface Produto{`
- `double getValor();`
-`}`
+> ```public interface Produto{```
+>  ```double getValor();```
+> ```}```
 
+**Fonte: **Desbravando java e Orientação a Bojetos - Rodrigo Turini
